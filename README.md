@@ -1,16 +1,68 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Dattatreya99/Dattatreya99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/banner.svg" alt="Dattatreya99 Banner" width="100%" />
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/Dattatreya99/S3OS">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+a+480x320+GUI+OS+from+scratch+on+ESP32-S3;Doom+Raycaster+%E2%80%A2+3D+Keyframe+Engine+%E2%80%A2+JS+Sandbox;ROM+JPEG%2FMJPEG+%E2%80%A2+PCM+Audio+%E2%80%A2+SmartHome+MQTT+%E2%80%A2+GPS" alt="Typing SVG" />
+</a>
+
+</div>
+
+---
+
+### Featured Project — [S3OS (ESP32-S3 GUI Operating System)](https://github.com/Dattatreya99/S3OS)
+
+<div align="center">
+
+<img src="assets/s3os_demo.gif" alt="S3OS Live Demo" width="480" />
+
+<br/>
+
+**34 Apps** • **`480×320` Delta-RLE GUI** • **Doom (`E1M1–E1M3`)** • **Render3D Studio** • **Sandboxed JS & CHIP-8** • **PSRAM Time-Travel Rewind**
+
+</div>
+
+---
+
+### Tech Stack
+
+<div align="center">
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Espressif](https://img.shields.io/badge/ESP--IDF_v5.5-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![ESP32-S3](https://img.shields.io/badge/ESP32--S3_N16R8-0F172A?style=for-the-badge&logo=espressif&logoColor=22d3ee)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-228B22?style=for-the-badge&logo=freertos&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
+![Bluetooth](https://img.shields.io/badge/NimBLE_BLE-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white)
+
+</div>
+
+---
+
+### GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.demolab.com/?user=Dattatreya99&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=Dattatreya99&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" height="165" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dattatreya99&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" height="165" alt="Top Languages" />
+
+</div>
+
+---
+
+### Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dattatreya99/Dattatreya99/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dattatreya99/Dattatreya99/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Dattatreya99/Dattatreya99/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
