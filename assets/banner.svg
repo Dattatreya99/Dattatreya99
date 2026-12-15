@@ -45,7 +45,7 @@
     DATTATREYA99
   </text>
   <text x="50%" y="126" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="16" letter-spacing="1.5">
-    EMBEDDED OS ARCHITECT  •  ESP32-S3  •  3D GRAPHICS  •  IOT
+    SCIENCE STUDENT  •  MAKER  •  BUILDING THINGS FOR FUN
   </text>
   <rect x="330" y="142" width="240" height="3" rx="1.5" fill="url(#glow)">
     <animate attributeName="width" values="180;280;180" dur="4s" repeatCount="indefinite"/>

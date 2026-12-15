@@ -5,10 +5,12 @@
 <br/>
 
 <a href="https://github.com/Dattatreya99/S3OS">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+a+480x320+GUI+OS+from+scratch+on+ESP32-S3;Doom+Raycaster+%E2%80%A2+3D+Keyframe+Engine+%E2%80%A2+JS+Sandbox;ROM+JPEG%2FMJPEG+%E2%80%A2+PCM+Audio+%E2%80%A2+SmartHome+MQTT+%E2%80%A2+GPS" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Just+a+science+student+who+loves+to+build+things;Built+S3OS+from+a+childhood+dream+on+ESP32-S3;Hardware+%E2%80%A2+Sensors+%E2%80%A2+3D+Graphics+%E2%80%A2+Experiments" alt="Typing SVG" />
 </a>
 
 </div>
+
+> *"Not a software engineer — just a science student experimenting, learning, and building things from scratch."*
 
 ---
 
